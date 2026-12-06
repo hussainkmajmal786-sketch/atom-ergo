@@ -1,0 +1,13 @@
+name = "atom-ergo"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+AWS_REGION = "ap-south-1"
+ERGO_MODEL_ID = "global.amazon.ergo-1.0"
+ERGO_REASONING_EFFORT = "low"
+ATOM_RATE_LIMIT_PER_MIN = "10"
+
+# Secrets (set once, never commit):
+#   npx wrangler secret put BEDROCK_API_KEY
+#   npx wrangler secret put ATOM_PASSCODE

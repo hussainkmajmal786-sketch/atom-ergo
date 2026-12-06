@@ -1,0 +1,15 @@
+{
+  "name": "atom-ergo",
+  "version": "0.1.0",
+  "description": "Atom: a ChatGPT-style assistant for India, powered by Amazon Ergo on Amazon Bedrock",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ajmal Hussain",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "check": "node --env-file-if-exists=.env scripts/check-ergo.mjs",
+    "test": "node --test",
+    "deploy": "wrangler deploy"
+  }
+}
